@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Keep the separately installed REA checkout out of the app repository.
+rea-source/
